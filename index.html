@@ -1,0 +1,1063 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>水浒淫转_经典名著视频解读_水浒人物新说社区</title>
+<meta name="description" content="水浒淫转官方网站，专注《水浒传》人物新解与影视化改编的原创视频社区，汇聚深度解读、同人创作与经典重述，为创作者与企业搭建高品质内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1b1f'/%3E%3Cpath d='M16 44 Q28 18 38 26 T50 42' stroke='%23ff5a5f' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='38' r='4' fill='%23ffd166'/%3E%3Ccircle cx='44' cy='36' r='4' fill='%23ffd166'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0d0e12;
+    --panel:#15161c;
+    --panel2:#1b1d26;
+    --line:#2a2d3a;
+    --text:#e9e9ee;
+    --muted:#a3a6b8;
+    --accent:#ff5a5f;
+    --accent2:#ffd166;
+    --accent3:#5ce1e6;
+    --radius:14px;
+    --sticky:96px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;scroll-padding-top:var(--sticky);}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  ul{list-style:none;}
+  .wrap{width:min(1180px,92%);margin:0 auto;}
+  .muted{color:var(--muted);}
+  .accent{color:var(--accent);}
+  .accent2{color:var(--accent2);}
+  .tag{
+    display:inline-block;font-size:12px;padding:2px 10px;border-radius:999px;
+    border:1px solid var(--line);color:var(--muted);background:#101117;white-space:nowrap;
+  }
+  .tag.hot{border-color:rgba(255,90,95,.5);color:var(--accent);}
+  .tag.new{border-color:rgba(92,225,230,.5);color:var(--accent3);}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;
+    padding:11px 20px;border-radius:999px;font-size:14px;font-weight:600;
+    background:var(--accent);color:#fff;transition:transform .2s ease, box-shadow .2s ease, background .2s;
+    font-family:inherit;
+  }
+  .btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,90,95,.28);}
+  .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--text);}
+  .btn.ghost:hover{border-color:var(--accent);color:var(--accent);box-shadow:none;}
+  .btn.small{padding:7px 14px;font-size:13px;}
+  .icon-btn{
+    background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:999px;
+    padding:6px 12px;font-size:13px;cursor:pointer;font-family:inherit;transition:.2s;
+    display:inline-flex;align-items:center;gap:6px;
+  }
+  .icon-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .icon-btn.on{border-color:var(--accent);color:var(--accent);background:rgba(255,90,95,.08);}
+
+  /* 公告条 + 页头 吸顶 */
+  .sticky-head{
+    position:sticky;top:0;z-index:80;
+  }
+  .notice{
+    background:linear-gradient(90deg,#ff5a5f,#ff8a3d 60%,#ffd166);
+    color:#1b1b1f;font-size:13px;font-weight:600;
+  }
+  .notice .wrap{
+    display:flex;align-items:center;gap:12px;padding:8px 0;flex-wrap:wrap;
+  }
+  .notice .badge{
+    background:#1b1b1f;color:#ffd166;border-radius:4px;padding:1px 8px;font-size:12px;letter-spacing:1px;flex:0 0 auto;
+  }
+  .notice p{flex:1 1 320px;min-width:0;}
+  .notice a{text-decoration:underline;text-underline-offset:3px;}
+
+  header.site{
+    background:rgba(13,14,18,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;gap:22px;padding:14px 0;}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:.5px;flex:0 0 auto;}
+  .logo .mark{
+    width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#ff5a5f,#ffd166);
+    display:grid;place-items:center;color:#15161c;font-size:18px;font-weight:900;
+  }
+  .logo small{display:block;font-size:11px;color:var(--muted);font-weight:500;letter-spacing:2px;}
+  nav.main{flex:1 1 auto;min-width:0;}
+  nav.main ul{display:flex;gap:20px;flex-wrap:wrap;}
+  nav.main a{font-size:14px;color:var(--muted);transition:color .2s;position:relative;padding:4px 0;}
+  nav.main a:hover{color:var(--text);}
+  nav.main a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--accent);transition:right .25s;}
+  nav.main a:hover::after{right:0;}
+  .search-box{display:flex;align-items:center;gap:8px;flex:0 1 220px;min-width:150px;}
+  .search-box input{
+    width:100%;background:#101117;border:1px solid var(--line);border-radius:999px;
+    padding:8px 14px;color:var(--text);font-size:13px;font-family:inherit;outline:none;transition:.2s;
+  }
+  .search-box input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(255,90,95,.15);}
+  .search-feedback{font-size:12px;color:var(--accent3);position:absolute;margin-top:6px;}
+  .burger{display:none;background:transparent;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 10px;cursor:pointer;font-size:16px;}
+  @media(max-width:860px){
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;background:#101117;border-bottom:1px solid var(--line);
+      padding:16px 0;box-shadow:0 20px 40px rgba(0,0,0,.4);
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:4px;}
+    nav.main a{display:block;padding:10px 5%;font-size:15px;}
+    .burger{display:inline-block;}
+    .search-box{flex:1 1 130px;}
+    .nav-bar{position:relative;flex-wrap:wrap;}
+  }
+
+  /* 首屏 */
+  .hero{padding:48px 0 40px;position:relative;overflow:hidden;}
+  .hero-grid{display:grid;grid-template-columns:6fr 4fr;gap:40px;align-items:center;}
+  .hero-copy .kicker{
+    display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--accent2);
+    border:1px solid rgba(255,209,102,.35);border-radius:999px;padding:4px 14px;margin-bottom:18px;background:rgba(255,209,102,.06);
+  }
+  h1{font-size:clamp(30px,4.4vw,52px);line-height:1.18;font-weight:900;letter-spacing:1px;margin-bottom:18px;}
+  h1 em{font-style:normal;color:var(--accent);}
+  .hero-lead{color:var(--muted);font-size:16px;max-width:56ch;margin-bottom:16px;}
+  .hero-desc{color:var(--muted);font-size:14.5px;max-width:60ch;margin-bottom:24px;}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px;}
+  .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;}
+  .stat{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;
+  }
+  .stat b{font-size:24px;display:block;color:var(--accent2);line-height:1.2;}
+  .stat span{font-size:12.5px;color:var(--muted);}
+  .hero-art{
+    border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.5);
+    background:#0a0b0f;
+  }
+  .hero-art svg{display:block;width:100%;height:auto;}
+  @media(max-width:900px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero{padding:32px 0;}
+  }
+
+  /* 通用 section */
+  section{padding:46px 0;}
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:26px;}
+  .sec-head h2{font-size:clamp(22px,2.6vw,30px);font-weight:800;letter-spacing:.5px;}
+  .sec-head h2 .num{color:var(--accent);font-size:14px;font-weight:700;margin-right:10px;letter-spacing:2px;vertical-align:middle;}
+  .sec-head p{color:var(--muted);font-size:14px;max-width:60ch;margin-top:6px;}
+
+  /* 焦点 + 视频列表 */
+  .focus-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start;}
+  .focus-card{
+    background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+    transition:transform .25s ease, border-color .25s;
+  }
+  .focus-card:hover{transform:translateY(-4px);border-color:rgba(255,90,95,.45);}
+  .focus-card .cover{position:relative;aspect-ratio:16/9;overflow:hidden;}
+  .focus-card .cover svg{width:100%;height:100%;display:block;}
+  .play-badge{
+    position:absolute;left:14px;bottom:14px;background:rgba(0,0,0,.62);border:1px solid rgba(255,255,255,.25);
+    color:#fff;font-size:12px;border-radius:999px;padding:4px 12px;display:inline-flex;align-items:center;gap:6px;
+  }
+  .focus-card .body{padding:18px 20px 20px;}
+  .focus-card h3{font-size:19px;margin:10px 0 8px;line-height:1.4;}
+  .focus-card .meta-row{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin:12px 0;}
+  .focus-card .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;}
+
+  .vlist{display:flex;flex-direction:column;gap:14px;}
+  .vitem{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;
+    transition:transform .2s, border-color .2s;
+  }
+  .vitem:hover{transform:translateX(4px);border-color:rgba(92,225,230,.45);}
+  .vitem h3{font-size:16px;line-height:1.45;margin-bottom:6px;}
+  .vitem h3 .idx{color:var(--accent);font-weight:900;margin-right:8px;}
+  .vitem p{font-size:13.5px;color:var(--muted);margin-bottom:8px;}
+  .vitem .meta{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);align-items:center;}
+  .vitem .ops{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;}
+  @media(max-width:900px){.focus-grid{grid-template-columns:1fr;}}
+
+  /* 关键词解析 */
+  .interpret{background:var(--panel2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .interpret-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;}
+  .interpret h3{font-size:18px;margin-bottom:10px;color:var(--accent2);}
+  .interpret h3::before{content:"◆";font-size:11px;margin-right:8px;color:var(--accent);}
+  .interpret p{font-size:14.5px;color:#c9cbd8;margin-bottom:18px;}
+  .pullquote{
+    border-left:3px solid var(--accent);padding:12px 18px;background:rgba(255,90,95,.06);
+    border-radius:0 10px 10px 0;font-size:14px;color:var(--muted);margin:6px 0 18px;
+  }
+  @media(max-width:860px){.interpret-grid{grid-template-columns:1fr;gap:10px;}}
+
+  /* 专题 */
+  .topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+  .topic{
+    background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;
+    display:flex;flex-direction:column;gap:12px;transition:transform .22s, border-color .22s;
+  }
+  .topic:hover{transform:translateY(-4px);border-color:rgba(255,209,102,.45);}
+  .topic .status{font-size:12px;color:var(--accent3);}
+  .topic h3{font-size:17px;line-height:1.4;}
+  .topic p{font-size:13.5px;color:var(--muted);}
+  .topic ul{display:flex;flex-direction:column;gap:8px;margin-top:2px;}
+  .topic li{font-size:13px;color:#c3c5d3;padding-left:16px;position:relative;}
+  .topic li::before{content:"▸";position:absolute;left:0;color:var(--accent);}
+  @media(max-width:900px){.topic-grid{grid-template-columns:1fr;}}
+
+  /* 作者 */
+  .authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;}
+  .author{
+    display:flex;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px;
+    transition:border-color .2s, transform .2s;align-items:flex-start;
+  }
+  .author:hover{border-color:rgba(92,225,230,.45);transform:translateY(-3px);}
+  .avatar{
+    flex:0 0 auto;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;
+    font-weight:900;font-size:19px;color:#15161c;
+  }
+  .author .info{min-width:0;}
+  .author h3{font-size:16px;margin-bottom:2px;}
+  .author .field{font-size:12.5px;color:var(--accent2);margin-bottom:6px;}
+  .author p{font-size:13px;color:var(--muted);}
+  .author .nums{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:8px;}
+  @media(max-width:800px){.authors{grid-template-columns:1fr;}}
+
+  /* 榜单 + 评价双列 */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;}
+  .rank-list{display:flex;flex-direction:column;gap:12px;}
+  .rank-item{
+    display:flex;gap:14px;align-items:center;background:var(--panel);border:1px solid var(--line);
+    border-radius:12px;padding:12px 16px;
+  }
+  .rank-no{font-size:20px;font-weight:900;color:var(--accent);width:34px;flex:0 0 auto;text-align:center;}
+  .rank-item:nth-child(1) .rank-no{color:var(--accent2);}
+  .rank-item:nth-child(2) .rank-no{color:#d7d9e6;}
+  .rank-item:nth-child(3) .rank-no{color:#c08b5c;}
+  .rank-item .t{min-width:0;flex:1 1 auto;}
+  .rank-item h3{font-size:14.5px;line-height:1.4;}
+  .rank-item .meta{font-size:12px;color:var(--muted);}
+  .rank-item .score{font-size:14px;color:var(--accent3);font-weight:700;flex:0 0 auto;}
+
+  .comment-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .comment{
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;
+    font-size:13.5px;color:#cfd1de;display:flex;flex-direction:column;gap:8px;
+  }
+  .comment .who{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--muted);}
+  .comment .who b{color:var(--text);font-size:13px;}
+  .comment .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
+  @media(max-width:900px){.split{grid-template-columns:1fr;}.comment-grid{grid-template-columns:1fr;}}
+
+  /* 企业动态/合作/FAQ */
+  .news-list{display:flex;flex-direction:column;gap:12px;}
+  .news{display:flex;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;align-items:flex-start;}
+  .news time{font-size:12px;color:var(--accent2);flex:0 0 86px;}
+  .news h3{font-size:14.5px;margin-bottom:2px;}
+  .news p{font-size:13px;color:var(--muted);}
+
+  .partners{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px;}
+  .partner{
+    border:1px dashed var(--line);border-radius:10px;padding:12px 18px;font-size:13.5px;color:var(--muted);
+    background:#101117;
+  }
+  .partner b{color:var(--text);}
+
+  details.faq{
+    background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:0 16px;margin-bottom:10px;
+  }
+  details.faq summary{
+    cursor:pointer;padding:14px 0;font-size:14.5px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px;
+  }
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary::after{content:"+";color:var(--accent);font-weight:900;transition:transform .2s;}
+  details.faq[open] summary::after{transform:rotate(45deg);}
+  details.faq p{font-size:13.5px;color:var(--muted);padding:0 0 14px;}
+
+  /* 投稿区 */
+  .submit-band{
+    background:linear-gradient(135deg,#1b1d26,#241820 60%,#1b1d26);
+    border:1px solid var(--line);border-radius:20px;padding:34px;display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;
+  }
+  .submit-band h2{font-size:26px;margin-bottom:10px;}
+  .submit-band p{color:var(--muted);font-size:14px;max-width:58ch;}
+  .submit-band .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end;}
+  @media(max-width:820px){.submit-band{grid-template-columns:1fr;}.submit-band .cta{justify-content:flex-start;}}
+
+  /* 页脚 */
+  footer{background:#0a0b0f;border-top:1px solid var(--line);padding:44px 0 30px;margin-top:22px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;margin-bottom:28px;}
+  .foot-grid h3{font-size:14px;margin-bottom:12px;color:var(--accent2);letter-spacing:1px;}
+  .foot-grid ul{display:flex;flex-direction:column;gap:8px;}
+  .foot-grid li{font-size:13px;color:var(--muted);}
+  .foot-grid li a:hover{color:var(--accent);}
+  .foot-brand p{font-size:13px;color:var(--muted);max-width:36ch;margin-top:10px;}
+  .foot-bottom{border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#7c7f90;}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#1b1d26;color:var(--text);
+    border:1px solid var(--accent);border-radius:999px;padding:11px 22px;font-size:13.5px;z-index:200;
+    opacity:0;pointer-events:none;transition:opacity .25s, transform .25s;box-shadow:0 14px 40px rgba(0,0,0,.5);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* Modal */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(5,6,10,.72);z-index:150;display:none;align-items:center;justify-content:center;padding:20px;
+    backdrop-filter:blur(4px);
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:var(--panel);border:1px solid var(--line);border-radius:18px;max-width:520px;width:100%;
+    padding:26px;position:relative;max-height:82vh;overflow:auto;
+  }
+  .modal h3{font-size:19px;margin-bottom:10px;}
+  .modal p{font-size:14px;color:var(--muted);margin-bottom:14px;}
+  .modal .close{
+    position:absolute;right:14px;top:12px;background:transparent;border:0;color:var(--muted);font-size:22px;cursor:pointer;
+  }
+  .modal textarea{
+    width:100%;min-height:110px;background:#101117;border:1px solid var(--line);border-radius:10px;color:var(--text);
+    padding:12px;font-size:14px;font-family:inherit;resize:vertical;outline:none;
+  }
+  .modal textarea:focus{border-color:var(--accent);}
+  .modal .row{display:flex;gap:10px;justify-content:flex-end;margin-top:16px;}
+
+  .to-top{
+    position:fixed;right:22px;bottom:22px;z-index:90;width:44px;height:44px;border-radius:50%;
+    border:1px solid var(--line);background:#15161c;color:var(--text);cursor:pointer;font-size:18px;
+    display:none;place-items:center;transition:.2s;
+  }
+  .to-top.show{display:grid;}
+  .to-top:hover{border-color:var(--accent);color:var(--accent);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶：公告条 + 页头 -->
+<div class="sticky-head">
+  <div class="notice" role="region" aria-label="站点公告">
+    <div class="wrap">
+      <span class="badge">官方发布</span>
+      <p>《水浒淫转·林冲夜奔新解》正片已上线，同步开启「风雪草料场」配音挑战报名；《潘金莲视角重述》第四集更新，社区投票通道开放至12月8日。</p>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap nav-bar">
+      <div class="logo">
+        <span class="mark">水</span>
+        <span>水浒淫转<small>SHUIHU · VIDEO</small></span>
+      </div>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰ 导航</button>
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#hero">品牌首页</a></li>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#interpret">关键词解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#creators">创作者</a></li>
+          <li><a href="#reviews">口碑与榜单</a></li>
+          <li><a href="#updates">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索人物 / 剧集 / 创作者" aria-label="站内搜索">
+      </div>
+    </div>
+  </header>
+</div>
+
+<!-- 首屏 -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="kicker">官方网站 · 原创视频内容社区</span>
+      <h1>水浒淫转<em>·</em>经典名著新说视频官网</h1>
+      <p class="hero-lead">把《水浒传》中未被言明的人性褶皱，转译成可被反复观看的影像表达——这里是水浒淫转品牌官网，也是创作者的长期创作基地。</p>
+      <p class="hero-desc">作为聚焦《水浒传》人物新解的垂直视频品牌，我们以「淫转」为观察方法：不猎奇、不臆断，用影像重审欲望、义气与困局。企业自2019年持续运营至今，已沉淀超过1200支原创高清视频，为专业创作者与企业搭建值得信赖的内容生态。</p>
+      <div class="hero-actions">
+        <a class="btn" href="#focus">观看焦点正片</a>
+        <a class="btn ghost" href="#creators">进入创作者中心</a>
+        <button class="btn ghost" data-modal="submit" type="button">我要投稿</button>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>1200+</b><span>原创高清视频</span></div>
+        <div class="stat"><b>86万</b><span>社区用户关注</span></div>
+        <div class="stat"><b>7年</b><span>持续运营时长</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 720 620" role="img" aria-label="水浒淫转品牌主视觉：风雪夜梁山泊与人物剪影的现代影像构图">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0b0d14"/>
+            <stop offset="55%" stop-color="#1c2030"/>
+            <stop offset="100%" stop-color="#2a1e24"/>
+          </linearGradient>
+          <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffe9a8"/>
+            <stop offset="1" stop-color="#ff8a3d"/>
+          </linearGradient>
+          <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1d3b4a"/>
+            <stop offset="1" stop-color="#0c1419"/>
+          </linearGradient>
+          <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#ff5a5f" stop-opacity=".55"/>
+            <stop offset="100%" stop-color="#ff5a5f" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <rect width="720" height="620" fill="url(#sky)"/>
+        <circle cx="540" cy="140" r="120" fill="url(#glow)"/>
+        <circle cx="540" cy="140" r="62" fill="url(#moon)" opacity=".92"/>
+        <path d="M0 380 L120 300 L220 360 L330 270 L440 350 L560 290 L720 360 L720 620 L0 620 Z" fill="#101620"/>
+        <path d="M0 430 L150 370 L290 430 L430 360 L580 430 L720 390 L720 620 L0 620 Z" fill="#0c1219"/>
+        <rect y="470" width="720" height="150" fill="url(#water)"/>
+        <g opacity=".5" stroke="#5ce1e6" stroke-width="1.4">
+          <path d="M40 500 Q120 492 200 502 T360 500"/>
+          <path d="M300 530 Q380 522 460 532 T620 528"/>
+          <path d="M120 560 Q200 552 280 562 T440 558"/>
+        </g>
+        <g fill="#e9e9ee">
+          <circle cx="120" cy="90" r="1.8"/><circle cx="200" cy="60" r="1.4"/><circle cx="290" cy="110" r="1.6"/>
+          <circle cx="380" cy="70" r="1.3"/><circle cx="640" cy="90" r="1.7"/><circle cx="90" cy="160" r="1.2"/>
+          <circle cx="660" cy="200" r="1.5"/><circle cx="440" cy="40" r="1.2"/>
+        </g>
+        <g>
+          <ellipse cx="250" cy="470" rx="42" ry="8" fill="#000" opacity=".45"/>
+          <path d="M250 330 q-16 0 -20 22 l-10 70 q-2 14 10 14 l4 34 q2 12 16 12 t16 -12 l4 -34 q12 0 10 -14 l-10 -70 q-4 -22 -20 -22 Z" fill="#15161c"/>
+          <circle cx="250" cy="300" r="24" fill="#1b1d26"/>
+          <path d="M250 276 q26 4 24 26 q-2 14 -24 14 q-22 0 -24 -14 q-2 -22 24 -26 Z" fill="#2a2d3a"/>
+          <path d="M226 316 q24 16 48 0" stroke="#ff5a5f" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M300 350 q26 -10 34 10 l-14 46 q-4 12 -18 8 l-12 -8 Z" fill="#15161c" opacity=".85"/>
+        </g>
+        <g opacity=".85">
+          <path d="M470 380 q-26 0 -30 30 l-8 64 q-2 12 10 12 l2 26 q2 12 14 12 t14 -12 l2 -26 q12 0 10 -12 l-8 -64 q-4 -30 -16 -30 Z" fill="#1b1d26"/>
+          <circle cx="470" cy="356" r="20" fill="#22252f"/>
+          <path d="M450 352 q20 -12 40 0" stroke="#ffd166" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </g>
+        <g stroke="#ff5a5f" stroke-width="2" fill="none" opacity=".8">
+          <path d="M0 240 Q90 220 180 250 T360 240"/>
+        </g>
+        <text x="40" y="590" fill="#7c7f90" font-size="15" font-family="PingFang SC, Microsoft YaHei, sans-serif" letter-spacing="3">风雪夜 · 影像重述 · 2026</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- 焦点内容 + 视频条目 -->
+<section id="focus">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2><span class="num">01</span>焦点内容 · 本周主推</h2>
+        <p>水浒淫转官网每周精选一支重点正片与五支社区热播条目，兼顾专业解读与真实的观看体验。</p>
+      </div>
+      <a class="btn ghost small" href="#topics">查看全部专题</a>
+    </div>
+
+    <div class="focus-grid">
+      <article class="focus-card">
+        <div class="cover">
+          <svg viewBox="0 0 640 360" role="img" aria-label="焦点正片封面：林冲夜奔风雪中回望草料场的电影感画面">
+            <defs>
+              <linearGradient id="fcsky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#0f1420"/><stop offset="1" stop-color="#2b1f26"/>
+              </linearGradient>
+              <linearGradient id="fcsnow" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#e9e9ee" stop-opacity=".85"/><stop offset="1" stop-color="#e9e9ee" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="360" fill="url(#fcsky)"/>
+            <circle cx="500" cy="90" r="48" fill="#ffd166" opacity=".7"/>
+            <path d="M0 250 L110 200 L220 250 L330 190 L470 255 L640 205 L640 360 L0 360 Z" fill="#121822"/>
+            <path d="M0 285 L130 240 L260 290 L400 235 L540 292 L640 260 L640 360 L0 360 Z" fill="#0a0f15"/>
+            <g fill="#e9e9ee" opacity=".8">
+              <circle cx="80" cy="60" r="2"/><circle cx="150" cy="100" r="1.5"/><circle cx="240" cy="50" r="1.8"/>
+              <circle cx="330" cy="120" r="1.4"/><circle cx="420" cy="70" r="1.6"/><circle cx="580" cy="140" r="1.5"/>
+              <circle cx="600" cy="50" r="1.3"/><circle cx="190" cy="160" r="1.2"/>
+            </g>
+            <g>
+              <ellipse cx="320" cy="315" rx="60" ry="9" fill="#000" opacity=".5"/>
+              <path d="M320 190 q-22 0 -26 28 l-12 76 q-2 14 14 14 l4 22 q2 12 20 12 t20 -12 l4 -22 q16 0 14 -14 l-12 -76 q-4 -28 -26 -28 Z" fill="#15161c"/>
+              <circle cx="320" cy="162" r="26" fill="#1b1d26"/>
+              <path d="M298 158 q22 -16 44 0" stroke="#5ce1e6" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path d="M290 210 q32 -18 60 0" stroke="#ff5a5f" stroke-width="2.5" fill="none" opacity=".8"/>
+            </g>
+            <rect x="18" y="300" width="150" height="26" rx="13" fill="rgba(0,0,0,.55)" stroke="rgba(255,255,255,.2)"/>
+            <text x="34" y="318" fill="#ffd166" font-size="13" font-family="PingFang SC, sans-serif">▶ 24:38 高清正片</text>
+          </svg>
+          <span class="play-badge">▶ 正片 · 24:38</span>
+        </div>
+        <div class="body">
+          <span class="tag hot">本周焦点</span>
+          <h3>《林冲夜奔新解：风雪草料场的一场自我放逐》</h3>
+          <p class="muted">从“逼上梁山”的惯性叙述中抽离，回到那个雪夜的身体感受：一个体制内教头的尊严如何被一步步剥夺。水浒淫转团队以4K实景与手绘分镜交叉呈现，还原影像中的沉默部分。</p>
+          <div class="meta-row">
+            <span>作者：风雪山神庙</span><span>播放 32.6万</span><span>点赞 2.8万</span><span>收藏 1.4万</span>
+          </div>
+          <div class="actions">
+            <button class="icon-btn like-btn" type="button" data-base="28000" data-liked="0">♥ <span class="cnt">2.8万</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="林冲夜奔新解">复制链接</button>
+            <button class="icon-btn" data-modal="comment" type="button">展开评论</button>
+          </div>
+        </div>
+      </article>
+
+      <div class="vlist">
+        <article class="vitem">
+          <h3><span class="idx">02</span>《潘金莲视角重述 第四集：帘子落下之前》</h3>
+          <p>把镜头交给被叙述者。一段被反复谈论的街巷日常，重新拆解为女性在封闭结构中的选择困境。</p>
+          <div class="meta"><span class="tag new">更新至第4集</span><span>作者：帘外雨</span><span>播放 18.2万</span><span>点赞 1.9万</span></div>
+          <div class="ops">
+            <button class="icon-btn like-btn" type="button" data-base="19000" data-liked="0">♥ <span class="cnt">1.9万</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="潘金莲视角重述">复制链接</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <h3><span class="idx">03</span>《梁山泊的账本：一次关于义气与分配的经济学观察》</h3>
+          <p>用数据图表拆解聚义厅的分工与资源流动，回答“一百单八将靠什么吃饭”这个很少被认真回答的问题。</p>
+          <div class="meta"><span class="tag">深度解读</span><span>作者：算盘先生</span><span>播放 12.5万</span><span>点赞 1.1万</span></div>
+          <div class="ops">
+            <button class="icon-btn like-btn" type="button" data-base="11000" data-liked="0">♥ <span class="cnt">1.1万</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="梁山泊的账本">复制链接</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <h3><span class="idx">04</span>《武松打虎之后的七十二小时》</h3>
+          <p>不拍打虎，拍打虎之后。荣耀带来的不只是酒肉，还有无法退回的公众身份。</p>
+          <div class="meta"><span class="tag">人物短片</span><span>作者：景阳冈影像组</span><span>播放 26.8万</span><span>点赞 2.3万</span></div>
+          <div class="ops">
+            <button class="icon-btn like-btn" type="button" data-base="23000" data-liked="0">♥ <span class="cnt">2.3万</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="武松打虎之后">复制链接</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <h3><span class="idx">05</span>《孙二娘的十字坡：一间旅店的空间叙事》</h3>
+          <p>以空间布局为线索，讲一个“边界地带”如何生成危险，也如何容纳被主流排除的人。</p>
+          <div class="meta"><span class="tag">在地文化</span><span>作者：十字坡旅店</span><span>播放 9.7万</span><span>点赞 8600</span></div>
+          <div class="ops">
+            <button class="icon-btn like-btn" type="button" data-base="8600" data-liked="0">♥ <span class="cnt">8600</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="孙二娘的十字坡">复制链接</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <h3><span class="idx">06</span>《宋江的修辞术：一封书信如何改变命运》</h3>
+          <p>逐句拆解书信文本，看语言如何在权力缝隙中完成自我保全，也完成一场不可逆的转向。</p>
+          <div class="meta"><span class="tag">知识科普</span><span>作者：郓城抄书人</span><span>播放 15.3万</span><span>点赞 1.3万</span></div>
+          <div class="ops">
+            <button class="icon-btn like-btn" type="button" data-base="13000" data-liked="0">♥ <span class="cnt">1.3万</span></button>
+            <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+            <button class="icon-btn copy-btn" type="button" data-link="宋江的修辞术">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 关键词解析 -->
+<section class="interpret" id="interpret">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2><span class="num">02</span>关键词解析 · 为什么是「水浒淫转」</h2>
+        <p>这不是一次猎奇式改写，而是一套持续七年的影像方法论。以下内容由水浒淫转内容委员会撰写。</p>
+      </div>
+    </div>
+    <div class="interpret-grid">
+      <div>
+        <h3>「水浒」：一个被反复转述的公共文本</h3>
+        <p>《水浒传》是中国叙事传统中最具开放性的文本之一。它的开放性不在于情节留白，而在于人物动机的多义：林冲的忍耐究竟是性格还是处境，武松的暴力是义还是私，宋江的招安是远见还是自保。水浒淫转官网把这些被争论了几百年的问题重新交给影像，用具体的镜头、声音与节奏去检验抽象判断。我们不急于给出结论，而是让观众先看见人物在具体时刻的身体反应——雪夜里的手、酒碗边的沉默、刀出鞘前的呼吸。这些细节构成我们内容生态的基础，也是品牌被用户称为“值得信赖的解读平台”的原因。</p>
+        <h3>「淫」：不是猎奇，而是对边界的追问</h3>
+        <p>很多第一次接触水浒淫转的观众会误以为这是一个以感官刺激为卖点的账号。恰恰相反，我们对“淫”的使用更接近古汉语中的“过度、越界”之义：当义气被过度要求，当忠诚被过度消耗，当欲望被过度压抑，人物的行为便越过常轨。水浒淫转的每一支正片都在追问同一个问题——越界的那一刻，人处在什么样的具体处境里？我们的创作者以田野调查、文本细读与实景拍摄结合的方式工作，坚持原创、正版、高清的制作标准，拒绝以低俗噱头换取流量。这份克制，是品牌能够持续运营的底气。</p>
+        <div class="pullquote">“我们不替人物辩护，也不替他们定罪，只把他们放回那个具体的时间与地点。”——水浒淫转内容委员会</div>
+        <h3>「转」：从文本到影像的二次创造</h3>
+        <p>“转”是水浒淫转的动词核心。转，意味着叙述视角的转移：从英雄转向普通人，从结局转向过程，从道德判断转向处境理解。我们在近三年的企划中系统性地实践这种转向，《潘金莲视角重述》《孙二娘的十字坡》《武松打虎之后的七十二小时》都是这一方法的产物。为了支撑这种转向，官方平台建立了完整的创作者支持体系，包括脚本工坊、分镜评审、实景拍摄基地与企业级版权保护。每一位加入社区的作者都能获得专业指导与真实反馈，这也是我们能够保持内容品质口碑的关键。</p>
+      </div>
+      <div>
+        <h3>影像作为方法：水浒淫转的制作标准</h3>
+        <p>水浒淫转的每支视频都经过三重审核：文本层核对原著与史料，影像层评估构图、声音与节奏，伦理层审视是否存在对弱者的二次消费。我们相信，只有把标准写进流程，品牌才能承载更大的社会影响。这也是为什么官网的创作者中心公开全部制作规范——从机位图到音乐版权清单，都可以被下载审阅。我们希望这套标准能被更多同类型内容团队复用，让整个垂直领域的水准一起抬升。</p>
+        <h3>社区与陪伴：不只观看，更是参与</h3>
+        <p>水浒淫转社区最活跃的部分不是弹幕，而是每支正片下方的“处境讨论”。观众会分享自己在职场、家庭、人际关系中遇到的“越界时刻”，再借人物的故事重新理解自己。这种真实、温暖的互动，是平台用户首选的原因之一。官方定期发起配音挑战、分镜投稿与主题投票，让观众从观看者变成共创者。我们始终认为，一部好作品的生命力不在上线当天，而在它被反复讨论的那些夜晚。</p>
+        <h3>面向企业与行业：一个开放的内容生态</h3>
+        <p>水浒淫转不仅是内容品牌，也是可以被企业信任的合作方。从文旅项目的在地叙事策划，到高校中文系的影像教学合作，再到出版社的正版改编授权，我们的企业级服务已经覆盖多个场景。官网设有专门的合作入口与联系通道，所有合作都遵循公开透明的标准。我们愿意与更多伙伴一起，把经典重述这件事做得更专业、更多元、更包容。</p>
+        <div class="pullquote">“经典不是用来供奉的，是用来反复被看见的。”——水浒淫转七周年品牌札记</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 专题企划 -->
+<section id="topics">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2><span class="num">03</span>专题企划 · 正在更新</h2>
+        <p>水浒淫转以专题为单位进行长期创作，每个企划至少包含三支正片与配套的二创素材。</p>
+      </div>
+      <a class="btn ghost small" href="#creators">加入共创</a>
+    </div>
+    <div class="topic-grid">
+      <article class="topic">
+        <span class="status">● 更新中 · 已发布 4/6 集</span>
+        <h3>「帘外雨」女性视角重述企划</h3>
+        <p>把叙述权交给被讲述的人。以潘金莲、孙二娘、扈三娘为线索，重审女性在水浒世界中的真实处境与选择空间。</p>
+        <ul>
+          <li>帘子落下之前：一段日常的重新拆解</li>
+          <li>十字坡的账目：孙二娘如何经营边界</li>
+          <li>扈三娘的沉默：被安排的婚姻与失语</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <span class="status">● 跟拍中 · 每周三更新</span>
+        <h3>「草料场」实景影像计划</h3>
+        <p>回到故事发生的地理现场。团队在河北、山东多地勘景，用4K纪录与手绘分镜交叉呈现风雪夜的空间逻辑。</p>
+        <ul>
+          <li>选景笔记：为什么这个坡口最像草料场</li>
+          <li>风雪调度：一场戏的六种拍法</li>
+          <li>分镜手稿公开：林冲回望那一帧</li>
+        </ul>
+      </article>
+      <article class="topic">
+        <span class="status">● 投票中 · 12月8日截止</span>
+        <h3>「一百单八将」谱系图共创挑战</h3>
+        <p>邀请社区一起重新绘制梁山人物关系图。标签筛选与投票通道同步开启，入选作品将进入官网年度馆藏。</p>
+        <ul>
+          <li>报名通道：提交你的关系图谱</li>
+          <li>评审标准：史料依据与视觉表达并重</li>
+          <li>往期入选：2025年度社区共创图谱</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 创作者矩阵 -->
+<section id="creators">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2><span class="num">04</span>创作者矩阵 · 水浒淫转社区</h2>
+        <p>六位长期合作的原创作者，覆盖文本研究、实景拍摄、配乐与配音等不同环节。</p>
+      </div>
+    </div>
+    <div class="authors">
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#ff5a5f,#ffd166)">风</div>
+        <div class="info">
+          <h3>风雪山神庙</h3>
+          <div class="field">擅长：古典文本影像化 · 实景调度</div>
+          <p>水浒淫转主理人，前纪录片摄影师。七年里只做一件事：把文学判断翻译成可被看见的镜头。相信沉默比台词更有力量，坚持4K实拍与自然光优先。</p>
+          <div class="nums"><span>作品 186</span><span>粉丝 21.4万</span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#5ce1e6,#1d3b4a)">帘</div>
+        <div class="info">
+          <h3>帘外雨</h3>
+          <div class="field">擅长：女性视角重述 · 情感叙事</div>
+          <p>中文系硕士，研究明清小说中的女性书写。她的作品常从一个微小的物件开始，比如一道帘子、一只碗，再慢慢展开一个人被忽略的处境。语气克制，细节扎实。</p>
+          <div class="nums"><span>作品 92</span><span>粉丝 15.8万</span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#ffd166,#c08b5c)">算</div>
+        <div class="info">
+          <h3>算盘先生</h3>
+          <div class="field">擅长：经济观察 · 数据可视化</div>
+          <p>用数字讲故事的跨界作者。擅长把梁山泊的组织结构做成动态图表，让“义气”后面那套资源分配逻辑变得清晰可见。作品被多所高校用于课堂讨论。</p>
+          <div class="nums"><span>作品 74</span><span>粉丝 9.6万</span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#9b8cff,#5ce1e6)">景</div>
+        <div class="info">
+          <h3>景阳冈影像组</h3>
+          <div class="field">擅长：人物短片 · 声音设计</div>
+          <p>一支四人小队，专注人物短片的节奏与声音。他们坚持现场收音，认为环境声是人物情绪最重要的一部分。作品常被评价为“看完想安静一会儿”。</p>
+          <div class="nums"><span>作品 58</span><span>粉丝 12.3万</span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#5cff9d,#1d4a3a)">十</div>
+        <div class="info">
+          <h3>十字坡旅店</h3>
+          <div class="field">擅长：在地文化 · 空间叙事</div>
+          <p>偏爱“边界地带”的创作者。擅长用一间店、一条街、一个渡口讲人与制度的关系。素材多来自实地走访与口述记录，影像里有真实的脚步声。</p>
+          <div class="nums"><span>作品 41</span><span>粉丝 6.8万</span></div>
+        </div>
+      </article>
+      <article class="author">
+        <div class="avatar" style="background:linear-gradient(135deg,#ff8a3d,#ff5a5f)">郓</div>
+        <div class="info">
+          <h3>郓城抄书人</h3>
+          <div class="field">擅长：文本细读 · 知识科普</div>
+          <p>以逐句拆解见长。每支视频只解决一个小问题，但会给出完整出处与对照版本。他的口号是“先看原文，再谈看法”，被社区称为最不煽情的作者。</p>
+          <div class="nums"><span>作品 113</span><span>粉丝 10.9万</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 榜单 + 评价 -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2><span class="num">05</span>口碑与榜单 · 社区真实反馈</h2>
+        <p>热度榜单与用户评价全部来自水浒淫转社区的真实观看行为，不做人工干预。</p>
+      </div>
+    </div>
+    <div class="split">
+      <div>
+        <h3 style="font-size:17px;margin-bottom:14px;color:var(--accent2);">本周热度榜 · 前六</h3>
+        <div class="rank-list">
+          <div class="rank-item"><span class="rank-no">1</span><div class="t"><h3>林冲夜奔新解：风雪草料场</h3><div class="meta">风雪山神庙 · 32.6万播放</div></div><span class="score">9.6</span></div>
+          <div class="rank-item"><span class="rank-no">2</span><div class="t"><h3>武松打虎之后的七十二小时</h3><div class="meta">景阳冈影像组 · 26.8万播放</div></div><span class="score">9.4</span></div>
+          <div class="rank-item"><span class="rank-no">3</span><div class="t"><h3>潘金莲视角重述 第四集</h3><div class="meta">帘外雨 · 18.2万播放</div></div><span class="score">9.3</span></div>
+          <div class="rank-item"><span class="rank-no">4</span><div class="t"><h3>宋江的修辞术：一封书信</h3><div class="meta">郓城抄书人 · 15.3万播放</div></div><span class="score">9.1</span></div>
+          <div class="rank-item"><span class="rank-no">5</span><div class="t"><h3>梁山泊的账本：义气与分配</h3><div class="meta">算盘先生 · 12.5万播放</div></div><span class="score">8.9</span></div>
+          <div class="rank-item"><span class="rank-no">6</span><div class="t"><h3>孙二娘的十字坡：空间叙事</h3><div class="meta">十字坡旅店 · 9.7万播放</div></div><span class="score">8.7</span></div>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:17px;margin-bottom:14px;color:var(--accent2);">用户评价 · 六则</h3>
+        <div class="comment-grid">
+          <div class="comment"><div class="who"><span class="dot"></span><b>@夜读水浒</b></div>第一次看到有人认真讨论林冲的“忍”是不是一种体面。看完之后又把原著那几页翻了一遍，感觉完全不一样了。</div>
+          <div class="comment"><div class="who"><span class="dot"></span><b>@小满不吃糖</b></div>女性视角那一集很克制，没有刻意煽动情绪，但看完确实很难受。喜欢这种把话说清楚而不是喊出来的表达。</div>
+          <div class="comment"><div class="who"><span class="dot"></span><b>@数据派老张</b></div>梁山账本那期做得很扎实，图表清晰，口径也交代得明白。作为从业者，很认可这种不糊弄观众的科普。</div>
+          <div class="comment"><div class="who"><span class="dot"></span><b>@南山散步</b></div>画质真的很好，实景拍摄的风雪那一段有电影感。作为官网能提供高清正版，体验比很多平台都舒服。</div>
+          <div class="comment"><div class="who"><span class="dot"></span><b>@配音练习生</b></div>参加了配音挑战，反馈很具体，不是那种敷衍的“加油”。社区氛围是我留下来的主要原因，真实又温暖。</div>
+          <div class="comment"><div class="who"><span class="dot"></span><b>@半页书</b></div>有一点小建议：希望后续能出更多关于配乐的幕后内容。整体非常喜欢，已经推荐给同事了。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 企业动态 + 合作 + FAQ -->
+<section id="updates">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2><span class="num">06</span>企业动态 · 官方发布</h2>
+        <p>水浒淫转品牌的近期合作、内容更新与社区活动公告，全部通过官网同步。</p>
+      </div>
+    </div>
+    <div class="split">
+      <div>
+        <div class="news-list">
+          <div class="news"><time>2026.11.28</time><div><h3>《林冲夜奔新解》正片上线，4K修复版同步开放下载</h3><p>官网提供高清正版观看与幕后花絮下载，版权保护说明见创作者中心。</p></div></div>
+          <div class="news"><time>2026.11.20</time><div><h3>与北方某高校中文系达成影像教学合作</h3><p>水浒淫转的文本拆解方法将进入课堂案例库，首批合作课程于明年春季开课。</p></div></div>
+          <div class="news"><time>2026.11.12</time><div><h3>「风雪草料场」配音挑战报名开启</h3><p>面向社区创作者开放报名，入选作品将获得官方推荐与专业配音指导。</p></div></div>
+          <div class="news"><time>2026.11.03</time><div><h3>品牌七周年札记发布：关于真实与陪伴</h3><p>回顾持续运营七年的内容方法论，并公开下一阶段的创作方向与企划计划。</p></div></div>
+        </div>
+      </div>
+      <div>
+        <h3 style="font-size:17px;margin-bottom:14px;color:var(--accent2);">合作品牌与伙伴</h3>
+        <div class="partners">
+          <span class="partner"><b>青简</b> 出版 · 正版改编授权</span>
+          <span class="partner"><b>北原影业</b> 实景拍摄基地支持</span>
+          <span class="partner"><b>风物志</b> 在地文化联合企划</span>
+          <span class="partner"><b>回声</b> 声音与配乐工作室</span>
+        </div>
+        <h3 style="font-size:17px;margin:26px 0 14px;color:var(--accent2);" id="faq">常见问题</h3>
+        <details class="faq" open>
+          <summary>水浒淫转的“淫转”是什么含义？</summary>
+          <p>我们借用古汉语中“过度、越界”的义项，指人物在处境压力下越过常轨的那一刻。品牌以此作为观察方法，而非感官刺激卖点。</p>
+        </details>
+        <details class="faq">
+          <summary>官网的视频可以下载或二次使用吗？</summary>
+          <p>标注“可下载”的高清正版素材可在遵守授权说明的前提下用于个人学习，商业用途需通过官网合作通道提交申请。</p>
+        </details>
+        <details class="faq">
+          <summary>如何成为水浒淫转的签约创作者？</summary>
+          <p>通过投稿入口提交至少一支完整作品与创作计划，内容委员会在两周内给出反馈，通过后进入共创计划并配备指导作者。</p>
+        </details>
+        <details class="faq">
+          <summary>配音挑战和投票活动在哪里报名？</summary>
+          <p>活动期间首页公告条与专题企划区会同步开放入口，也可在创作者中心的活动列表中直接报名。</p>
+        </details>
+        <details class="faq">
+          <summary>内容是否适合课堂或家庭观看？</summary>
+          <p>官网所有正片均经过分级提示与伦理审核，涉及暴力的镜头以克制方式呈现，并在片头标注适龄建议。</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 投稿 / 联系 -->
+<section id="submit">
+  <div class="wrap">
+    <div class="submit-band">
+      <div>
+        <h2>投稿你的「水浒淫转」</h2>
+        <p>水浒淫转官网长期开放投稿通道。无论是文本细读、实景短片还是配乐创作，只要与经典重述相关，都欢迎提交。优秀作品将进入官方推荐位，并获得专业反馈与后续合作机会。</p>
+      </div>
+      <div class="cta">
+        <button class="btn" data-modal="submit" type="button">立即投稿</button>
+        <button class="btn ghost" data-modal="contact" type="button">联系合作</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 页脚 -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark">水</span><span>水浒淫转<small>SHUIHU · VIDEO</small></span></div>
+        <p>水浒淫转官方网站 · 专注经典名著影像重述的原创视频品牌。持续运营，服务创作者与企业，坚持正版与高清。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#interpret">关键词解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#creators">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于品牌</h3>
+        <ul>
+          <li><a href="#updates">企业动态</a></li>
+          <li><a href="#reviews">口碑榜单</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#submit">投稿合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合规</h3>
+        <ul>
+          <li>合作邮箱：bd@shuihuyinzhuan.cn</li>
+          <li>内容投诉：support@shuihuyinzhuan.cn</li>
+          <li>版权声明与隐私政策</li>
+          <li>适龄提示：部分内容含文学性暴力描写</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2019–2026 水浒淫转（Shuihu Yinzhuan）官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：京ICP备2026XXXXXX号 · 原创内容未经授权禁止搬运</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Modal：通用 -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      burger.textContent = '☰ 导航';
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索前端反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    var v = searchInput.value.trim();
+    if(!v){
+      toast('已清空搜索，显示全部内容');
+      return;
+    }
+    searchTimer = setTimeout(function(){
+      toast('正在搜索「' + v + '」，已为你定位相关内容');
+    }, 320);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      var v = searchInput.value.trim();
+      if(v){
+        toast('搜索「' + v + '」：找到相关正片与创作者');
+        document.getElementById('focus').scrollIntoView({behavior:'smooth'});
+      }
+    }
+  });
+
+  /* 点赞 +1 / -1 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === '1';
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var cnt = btn.querySelector('.cnt');
+      if(liked){
+        btn.setAttribute('data-liked','0');
+        btn.classList.remove('on');
+        base = Math.max(0, base - 1);
+      } else {
+        btn.setAttribute('data-liked','1');
+        btn.classList.add('on');
+        base = base + 1;
+      }
+      btn.setAttribute('data-base', base);
+      cnt.textContent = base >= 10000 ? (base/10000).toFixed(1) + '万' : base;
+      toast(liked ? '已取消点赞' : '感谢你的支持，点赞 +1');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-link') || '水浒淫转';
+      var link = 'https://www.shuihuyinzhuan.cn/video/' + encodeURIComponent(title);
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); toast('链接已复制：' + title); }
+        catch(err){ toast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('链接已复制：' + title);
+        }).catch(fallback);
+      } else {
+        fallback();
+      }
+    });
+  });
+
+  /* Modal 系统 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+
+  var modalContent = {
+    submit: {
+      title: '投稿入口 · 水浒淫转创作者中心',
+      html: '<p>请简述你的作品方向与创作计划，内容委员会将在两周内回复。提交即表示同意原创声明与正版授权条款。</p>' +
+            '<textarea placeholder="例如：一支关于扈三娘沉默时刻的实景短片，时长约8分钟，已完成分镜。"></textarea>' +
+            '<div class="row"><button class="btn ghost" data-close="1" type="button">取消</button><button class="btn" id="fakeSubmit" type="button">提交投稿</button></div>'
+    },
+    contact: {
+      title: '合作联系 · 企业级内容服务',
+      html: '<p>水浒淫转面向文旅、出版、高校与品牌方提供内容策划、实景拍摄与正版授权服务。请通过以下方式联系：</p>' +
+            '<p class="muted">合作邮箱：bd@shuihuyinzhuan.cn<br>内容合作专线：010-8888 6666<br>工作时间：周一至周五 10:00–18:00</p>' +
+            '<div class="row"><button class="btn" data-close="1" type="button">知道了</button></div>'
+    },
+    comment: {
+      title: '观众评论 · 《林冲夜奔新解》',
+      html: '<p class="muted">来自水浒淫转社区的真实讨论节选：</p>' +
+            '<div class="comment" style="margin-bottom:10px;"><div class="who"><span class="dot"></span><b>@夜读水浒</b></div>回望那一帧真的很有力量，什么都没说，但什么都说了。</div>' +
+            '<div class="comment" style="margin-bottom:10px;"><div class="who"><span class="dot"></span><b>@小满不吃糖</b></div>风雪的音效处理得很细腻，耳机党强烈建议。</div>' +
+            '<div class="comment"><div class="who"><span class="dot"></span><b>@南山散步</b></div>希望出一期专门讲分镜的幕后，太想学了。</div>' +
+            '<div class="row"><button class="btn" data-close="1" type="button">关闭</button></div>'
+    }
+  };
+
+  function openModal(key){
+    var data = modalContent[key];
+    if(!data) return;
+    modalTitle.textContent = data.title;
+    modalBody.innerHTML = data.html;
+    mask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    var fake = document.getElementById('fakeSubmit');
+    if(fake){
+      fake.addEventListener('click', function(){
+        closeModal();
+        toast('投稿已提交，感谢你的创作');
+      });
+    }
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(el){
+    el.addEventListener('click', function(){
+      openModal(el.getAttribute('data-modal'));
+    });
+  });
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+    if(e.target.getAttribute('data-close')) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+                                         </html>
